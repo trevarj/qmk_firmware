@@ -66,6 +66,7 @@ CMakeLists.txt
 *.pdf
 
 # Let these ones be user specific, since we have so many different configurations
+/.direnv/
 *.code-workspace
 .stfolder
 .tags
