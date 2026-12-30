@@ -2,8 +2,9 @@ dfu=$(command -v dfu-programmer)
 printf '%s\n' 'YMD75 rev3 only. Disconnect any other ATmega32U4 DFU devices.'
 sudo -v
 printf '%s\n' \
-  'Enter DFU now: hold Space and tap Esc on the old keymap, or hold left Ctrl while plugging in.' \
-  'The left Ctrl method resets saved QMK settings. Waiting up to 60 seconds.'
+  'Enter DFU now: hold Fn (right of Space) and tap Esc. On the old keymap, use Space+Esc.' \
+  'You can also hold the bottom-left Ctrl while plugging in. This resets saved QMK settings.' \
+  'Waiting up to 60 seconds.'
 
 for (( attempt = 0; attempt < 60; attempt++ )); do
   devices=$(lsusb -d 03eb:2ff4) || [[ $? == 1 ]]
